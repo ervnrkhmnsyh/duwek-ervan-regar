@@ -1,0 +1,8 @@
+node_modules
+.next
+out
+.env*.local
+data/kaskita-db.json
+*.log
+
+.vercel
